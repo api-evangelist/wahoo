@@ -105,7 +105,7 @@ Individual events and webhooks the provider emits.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Wahoo Agentic Access](https://apis.io/agentic-access/wahoo/wahoo-agentic-access/)
+- [Wahoo Fitness Agentic Access](https://apis.io/agentic-access/wahoo/wahoo-agentic-access/)
 
 #### JSON Schema (2)
 
@@ -130,8 +130,8 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Wahoo Power Zones Example](https://apis.io/examples/wahoo/wahoo-power-zones-example/)
-- [Wahoo Workout Summary Event Example](https://apis.io/examples/wahoo/wahoo-workout-summary-event-example/)
+- [Wahoo Fitness Power Zones Example](https://apis.io/examples/wahoo/wahoo-power-zones-example/)
+- [Wahoo Fitness Workout Summary Event Example](https://apis.io/examples/wahoo/wahoo-workout-summary-event-example/)
 
 #### Collections (9)
 
@@ -147,37 +147,51 @@ Postman and Open Collection request collections.
 - [Wahoo Cloud Permissions Workout Summaries API](https://apis.io/collections/wahoo/open-wahoo-workout-summaries-api/)
 - [Wahoo Cloud Permissions Workouts API](https://apis.io/collections/wahoo/open-wahoo-workouts-api/)
 
-#### Governance rules (2)
+#### Overlays (8)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Wahoo Fitness Permissions Api Phrasing Overlay](https://apis.io/overlays/wahoo/wahoo-permissions-api-phrasing-overlay/)
+- [Wahoo Fitness Plans Api Phrasing Overlay](https://apis.io/overlays/wahoo/wahoo-plans-api-phrasing-overlay/)
+- [Wahoo Fitness Power Zones Api Phrasing Overlay](https://apis.io/overlays/wahoo/wahoo-power-zones-api-phrasing-overlay/)
+- [Wahoo Fitness Routes Api Phrasing Overlay](https://apis.io/overlays/wahoo/wahoo-routes-api-phrasing-overlay/)
+- [Wahoo Fitness Users Api Phrasing Overlay](https://apis.io/overlays/wahoo/wahoo-users-api-phrasing-overlay/)
+- [Wahoo Fitness Workout File Uploads Api Phrasing Overlay](https://apis.io/overlays/wahoo/wahoo-workout-file-uploads-api-phrasing-overlay/)
+- [Wahoo Fitness Workout Summaries Api Phrasing Overlay](https://apis.io/overlays/wahoo/wahoo-workout-summaries-api-phrasing-overlay/)
+- [Wahoo Fitness Workouts Api Phrasing Overlay](https://apis.io/overlays/wahoo/wahoo-workouts-api-phrasing-overlay/)
+
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [Wahoo Fitness — asyncapi rules](https://apis.io/rules/wahoo/wahoo-asyncapi-spectral-rules/)
 - [Wahoo Fitness — jsonschema rules](https://apis.io/rules/wahoo/wahoo-jsonschema-spectral-rules/)
+- [Wahoo Fitness API Rules](https://apis.io/rules/wahoo/wahoo-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Wahoo Authentication](https://apis.io/security/wahoo/wahoo-authentication/)
-- [Wahoo Domain Security](https://apis.io/security/wahoo/wahoo-domain-security/)
+- [Wahoo Fitness Authentication](https://apis.io/security/wahoo/wahoo-authentication/)
+- [Wahoo Fitness Domain Security](https://apis.io/security/wahoo/wahoo-domain-security/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Wahoo Scopes](https://apis.io/scopes/wahoo/wahoo-scopes/)
+- [Wahoo Fitness Scopes](https://apis.io/scopes/wahoo/wahoo-scopes/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Wahoo Plans Pricing](https://apis.io/plans/wahoo/wahoo-plans-pricing/)
+- [Wahoo Fitness Plans Pricing](https://apis.io/plans/wahoo/wahoo-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Wahoo Rate Limits](https://apis.io/rate-limits/wahoo/wahoo-rate-limits/)
+- [Wahoo Fitness Rate Limits](https://apis.io/rate-limits/wahoo/wahoo-rate-limits/)
 
 ## Where to find this API
 
@@ -187,21 +201,23 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [API reference](https://cloud-api.wahooligan.com/)
 - [Support](https://support.wahoofitness.com/)
 - [Blog](https://www.wahoofitness.com/blog)
+- [Terms of service](https://www.wahoofitness.com/terms-of-service)
+- [Privacy policy](https://www.wahoofitness.com/privacy-policy)
 
 ## API Evangelist rating
 
-**Kin Score 46.5** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 46.6** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 57.1 |
 | Contract quality | 67.6 |
 | Contract governance | 27.3 |
-| Operational transparency | 17.1 |
+| Operational transparency | 15.5 |
 | Developer ergonomics | 39.3 |
-| Access clarity | 28.9 |
+| Access clarity | 34.0 |
 
-**Agent readiness 27.6** — agent-aware
+**Agent readiness 27.1** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -214,7 +230,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | — |
 | OpenAPI Examples | documented (partial credit) |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -226,8 +242,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 31.1** — Energy & Utilities
+**Regulatory alignment 26.2** — Energy & Utilities
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/wahoo/](https://apis.io/providers/wahoo/).
 
